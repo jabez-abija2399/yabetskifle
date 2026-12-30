@@ -156,7 +156,7 @@ export const ProjectDetailWrapper = ({ id, initialProject = null }: Props) => {
                 </span>
                 {project.featured && (
                   <span className="px-2.5 py-1 rounded-2xl border border-border text-accent font-medium">
-                    Featured Spec
+                    Featured
                   </span>
                 )}
               </div>
@@ -358,8 +358,8 @@ export const ProjectDetailWrapper = ({ id, initialProject = null }: Props) => {
             <div className="lg:sticky lg:top-24 space-y-6">
               <div className="border border-border bg-card rounded-2xl p-6  space-y-6 font-mono text-xs">
                 <div className="border-b border-border pb-3 flex justify-between items-center text-muted-foreground">
-                  <span className="text-foreground font-semibold">Metadata manifest</span>
-                  <span>spec.tbl</span>
+                  <span className="text-foreground font-semibold">About this project</span>
+                  <span></span>
                 </div>
 
                 <div className="space-y-1">

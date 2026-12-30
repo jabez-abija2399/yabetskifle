@@ -32,7 +32,7 @@ export const ProjectsAllWrapper = () => {
             </p>
           </div>
           <div className="font-mono text-xs text-muted-foreground">
-            <span>[total: {isLoading ? "—" : String(projects.length).padStart(2, "0")} cataloged systems]</span>
+            {!isLoading && <span>{projects.length} projects</span>}
           </div>
         </div>
 

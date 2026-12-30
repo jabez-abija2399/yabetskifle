@@ -5,6 +5,7 @@ import {
   FAQ, Language, Message,
   Post, Education, Certification
 } from "@/types/portfolio"
+import { correctCopy, correctProject } from "@/lib/corrections"
 
 export interface DbSkillCategory {
   id?: string
@@ -32,7 +33,7 @@ const ensureArray = (val: unknown): string[] => {
   return []
 }
 
-const transformProject = (p: Record<string, unknown>): Project => ({
+const transformProject = (p: Record<string, unknown>): Project => correctProject({
   ...(p as unknown as Project),
   tags: ensureArray(p.tags),
   images: ensureArray(p.images),
@@ -118,11 +119,11 @@ export const PortfolioService = {
   async getSiteCopy(): Promise<Record<string, string>> {
     const { data } = await supabase.from("site_copy").select("key,value")
     // Preserve empty strings as intentional. Only NULL is treated as "missing".
-    return Object.fromEntries(
+    return correctCopy(Object.fromEntries(
       (data || [])
         .filter((r: { key: string; value: string | null }) => r.value !== null)
         .map((r: { key: string; value: string | null }) => [r.key, r.value as string])
-    )
+    ))
   },
 
   async getSiteCopyRows(): Promise<Array<{ key: string; value: string; description?: string; group_name?: string; sort_order?: number }>> {

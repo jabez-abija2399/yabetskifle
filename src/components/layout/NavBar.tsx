@@ -99,14 +99,6 @@ export const Navbar = ({ copy }: Props) => {
 
           {/* Right rail */}
           <div className="flex items-center gap-2">
-            <div className="hidden items-center gap-2 px-2 text-xs text-muted-foreground lg:flex">
-              <span className="relative flex h-2 w-2">
-                <span className="absolute inset-0 animate-ping rounded-full bg-accent opacity-60" />
-                <span className="relative inline-flex h-2 w-2 rounded-full bg-accent" />
-              </span>
-              <span>Available</span>
-            </div>
-
             <ThemeToggle size="compact" />
 
             <Magnetic className="hidden sm:inline-block">

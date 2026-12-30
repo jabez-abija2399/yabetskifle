@@ -48,19 +48,19 @@ export const Footer = ({ settings, profile, copy }: Props) => {
         {/* Closing call to action */}
         <div className="flex flex-col items-start justify-between gap-8 rounded-3xl border border-border bg-card/70 p-8 backdrop-blur-sm md:flex-row md:items-center md:p-12">
           <div className="max-w-2xl space-y-4">
-            <span className="eyebrow-chip">{t(copy, "footer.cta_eyebrow", "Available for work")}</span>
+            <span className="eyebrow-chip">{t(copy, "footer.cta_eyebrow", "Contact")}</span>
             <h3 className="text-3xl font-semibold tracking-tight text-foreground md:text-5xl text-balance">
               {renderRichTitle(t(copy, "footer.cta_title", "Let's engineer something *remarkable* together."), "text-accent")}
             </h3>
           </div>
           <Magnetic>
-            <a
-              href="#contact"
+            <Link
+              href="/#contact"
               className="group inline-flex h-14 shrink-0 items-center gap-2 rounded-full bg-accent px-7 text-sm font-medium text-accent-foreground transition-all hover:bg-accent-hover hover:shadow-[0_12px_32px_-10px_var(--glow)]"
             >
               {t(copy, "footer.cta_button", "Start a project")}
               <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-            </a>
+            </Link>
           </Magnetic>
         </div>
 

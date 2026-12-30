@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react"
 import { createSupabaseClient } from "@/lib/supabase"
 import { Project } from "@/types/portfolio"
+import { correctProject } from "@/lib/corrections"
 import { toast } from "sonner"
 
 const supabase = createSupabaseClient()
@@ -19,7 +20,7 @@ export const useProjects = () => {
         .eq("is_published", true)
         .order("order_index", { ascending: true })
 
-      if (data) setProjects(data)
+      if (data) setProjects(data.map(correctProject))
       if (error) toast.error("Could not load projects")
       setIsLoading(false)
     }
