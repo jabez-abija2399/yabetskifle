@@ -18,8 +18,8 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Yabets Kifle","url":"https://yabetskifle.vercel.app/","image":"https://yabetskifle.vercel.app/og.jpg","jobTitle":"Frontend and full-stack developer","worksFor":{"@type":"Organization","name":"Axova","url":"https://www.axova.io/"},"address":{"@type":"PostalAddress","addressLocality":"Addis Ababa","addressCountry":"ET"},"knowsLanguage":["am","en"],"knowsAbout":["React","Next.js","TypeScript","Node.js","PostgreSQL"],"sameAs":["https://www.linkedin.com/in/yabets-kifle/","https://github.com/jabez-abija2399"]}
 </script>
-  <script type="module" crossorigin src="/assets/index-CDpJmqXQ.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-Ccl6VE9-.css">
+  <script type="module" crossorigin src="/assets/index-BfrxSPaI.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/style-Ccl6VE9-.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
@@ -61,7 +61,7 @@
       <p class="lead">Wedding guests scan a code, then their wishes and photos appear on the big screen. No app, no login.</p>
       <p>I’m co-founder and lead the frontend. I built the live signboard, which updates as guests write, and exports that print at A3 and A2 without going soft.</p>
       <p class="tools">Next.js, TypeScript, Supabase Realtime, Fabric.js</p>
-      <p><a class="button" href="https://harifmoments.com">Open harifmoments.com</a></p>
+      <p class="actions"><a class="button" href="/work/harifmoments">See how I built it</a> <a class="textlink" href="https://harifmoments.com">Open harifmoments.com</a></p>
     </div>
   </section>
 
@@ -72,7 +72,7 @@
       <p class="lead">A café owner describes the business in a chat, in Amharic or English, and gets a working website.</p>
       <p>I built it alone. Each site comes with booking or order forms, sends alerts to Telegram, and paid plans go through Telebirr.</p>
       <p class="tools">Named after the gojo, the round thatched house in this room</p>
-      <p><a class="button" href="https://gojoline.afridea.et/en">Open gojoline.afridea.et</a></p>
+      <p class="actions"><a class="button" href="/work/gojoline">See how I built it</a> <a class="textlink" href="https://gojoline.afridea.et/en">Open gojoline.afridea.et</a></p>
     </div>
   </section>
 
@@ -83,7 +83,7 @@
       <p class="lead">Where Ethiopia asks each other things: rent, passports, exams, which kitfo is best.</p>
       <p>I founded it and built all of it: questions, discussions, polls, events and place reviews, in Amharic and English.</p>
       <p class="tools">Next.js, TypeScript, PostgreSQL on Neon, Drizzle</p>
-      <p><a class="button" href="https://afridea.et">Open afridea.et</a></p>
+      <p class="actions"><a class="button" href="/work/afridea">See how I built it</a> <a class="textlink" href="https://afridea.et">Open afridea.et</a></p>
     </div>
   </section>
 
@@ -94,7 +94,7 @@
       <p class="lead">The website of a deep tech summit in Germany, built from Addis Ababa.</p>
       <p>I shipped its first production version as a remote intern at HOPn: more than 15 reusable components, and pages that load 15% faster than when I started. Their team has grown the site since.</p>
       <p class="tools">React, TypeScript, Tailwind CSS, REST APIs</p>
-      <p><a class="button" href="https://munichtechexpo.com">Open munichtechexpo.com</a></p>
+      <p class="actions"><a class="button" href="/work/munich-tech-expo">See how I built it</a> <a class="textlink" href="https://munichtechexpo.com">Open munichtechexpo.com</a></p>
     </div>
   </section>
 
@@ -102,8 +102,8 @@
     <section class="also" aria-labelledby="also-h">
       <h2 id="also-h">Smaller builds on the same street</h2>
       <ul class="rows">
-        <li><h3><a href="https://swafri-blockchain-real-estate.vercel.app/">EstateLedger</a></h3><p>Hackathon project. Find a property on the map, then check who really owns it before you pay.</p><p class="tools">Map search, wallet proof, escrow steps</p></li>
-        <li><h3>Stock management system</h3><p>Inventory for a shop or warehouse, where staff and admins see different things.</p><p class="tools">Next.js, Prisma, PostgreSQL</p></li>
+        <li><h3><a href="/work/estateledger">EstateLedger</a></h3><p>Hackathon project. Find a property on the map, then check who really owns it before you pay.</p><p class="tools">Map search, wallet proof, escrow steps</p></li>
+        <li><h3><a href="/work/stock-management">Stock management system</a></h3><p>Inventory for a shop or warehouse, where staff and admins see different things.</p><p class="tools">Next.js, Prisma, PostgreSQL</p></li>
         <li><h3>Training centre dashboard</h3><p>Freelance work. Students, courses and payments in one admin panel for more than 100 users.</p><p class="tools">React, TypeScript, Tailwind CSS</p></li>
       </ul>
     </section>
@@ -174,7 +174,7 @@
     id = sessionStorage.yt_sid ||= crypto.randomUUID()
     if (!sessionStorage.yt_seen) { sessionStorage.yt_seen = '1'; isNew = true }
   } catch {}
-  const body = JSON.stringify({ type: 'pageview', path: '/', referrer: document.referrer || undefined, sessionId: id, isNew })
+  const body = JSON.stringify({ type: 'pageview', path: location.pathname, referrer: document.referrer || undefined, sessionId: id, isNew })
   navigator.sendBeacon?.('/api/track', new Blob([body], { type: 'application/json' }))
 })()
 </script>

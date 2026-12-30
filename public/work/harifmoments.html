@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HarifMoments, by Yabets Kifle</title>
+<meta name="description" content="Wedding guests scan a code, then their wishes and photos appear on the big screen.">
+<meta name="theme-color" content="#6d1a2d">
+<link rel="canonical" href="https://yabetskifle.vercel.app/work/harifmoments">
+<meta property="og:type" content="article">
+<meta property="og:title" content="HarifMoments, by Yabets Kifle">
+<meta property="og:description" content="Wedding guests scan a code, then their wishes and photos appear on the big screen.">
+<meta property="og:url" content="https://yabetskifle.vercel.app/work/harifmoments">
+<meta property="og:image" content="https://yabetskifle.vercel.app/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/archivo-BiZWqQLQ.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" crossorigin href="/assets/style-Ccl6VE9-.css">
+  <link rel="stylesheet" crossorigin href="/assets/work-BBHwabOk.css">
+</head>
+<body class="work" style="--floor:#6d1a2d;--on:#fff">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top">
+  <a class="plate" href="/">Yabets Kifle</a>
+  <nav class="plate" aria-label="Main"><a href="/#harifmoments">Work</a><a href="/#about">About</a><a href="/#contact">Contact</a></nav>
+</header>
+<main id="main" tabindex="-1">
+  <div class="sign"><div>
+    <h1>HarifMoments</h1>
+    <p class="lead">Wedding guests scan a code, then their wishes and photos appear on the big screen.</p>
+    <p class="actions"><a class="button" href="https://harifmoments.com">Open harifmoments.com</a> <a class="textlink" href="https://yabetskifle.vercel.app/blog/real-time-event-platform-nextjs-supabase">Read my article on it</a></p>
+  </div></div>
+  <dl class="facts"><div><dt>My part</dt><dd>Co-founder, frontend lead</dd></div><div><dt>When</dt><dd>November 2025 to now</dd></div><div><dt>Built with</dt><dd>Next.js, TypeScript, Supabase, Fabric.js, Tailwind CSS</dd></div></dl>
+  <figure><img src="/assets/harif-board-C81qUYiW.webp" width="1280" height="620" alt="An earlier HarifMoments home page, showing a finished wedding board covered in guests’ wishes"><figcaption>The board guests write on, from the April 2026 home page</figcaption></figure>
+  <section><h2>Why it exists</h2><div><p class="lead">Paper guestbooks get lost and group chats get buried. Hosts wanted one place where every wish and photo from the day stays, without asking guests to install an app.</p></div></section>
+  <section><h2>What I built</h2><ul><li>A live signboard that updates while guests write</li><li>QR entry with no app and no login, for replies, wishes and photos</li><li>A canvas editor where hosts arrange the board</li><li>Exports that print at A3 and A2</li><li>An installable web app</li></ul></section>
+  <figure><img src="/assets/harif-invites-CsAmwaG4.webp" width="1280" height="800" alt="HarifMoments invitation templates, several of them in Amharic" loading="lazy"><figcaption>Invitation designs, in Amharic and English</figcaption></figure>
+  <section><h2>Worth knowing</h2><div><h3>Canvas instead of the page</h3><p>I first drew the board with React elements. It got slow, so I rebuilt the rendering on canvas with Fabric.js.</p><h3>Sharp on every screen</h3><p>Boards looked soft on high-density screens and in print. I fixed the scaling so they stay crisp.</p><h3>Guests test the limits</h3><p>Anything a guest sends can land on a big screen in front of the family. The moderation queue needed more design time than I expected.</p></div></section>
+  <nav class="next" aria-label="More projects"><a href="/work/gojoline"><span>Next project</span><b>Gojoline</b></a><a class="textlink" href="/#harifmoments">Back to the building</a></nav>
+</main>
+<script>
+// Counts the visit for the admin analytics page, like src/lib/analytics-client.ts
+(() => {
+  let id = 'unknown', isNew = false
+  try {
+    id = sessionStorage.yt_sid ||= crypto.randomUUID()
+    if (!sessionStorage.yt_seen) { sessionStorage.yt_seen = '1'; isNew = true }
+  } catch {}
+  const body = JSON.stringify({ type: 'pageview', path: location.pathname, referrer: document.referrer || undefined, sessionId: id, isNew })
+  navigator.sendBeacon?.('/api/track', new Blob([body], { type: 'application/json' }))
+})()
+</script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Stock management system, by Yabets Kifle</title>
+<meta name="description" content="Inventory for a shop or warehouse, where staff and admins see different things.">
+<meta name="theme-color" content="#22313b">
+<link rel="canonical" href="https://yabetskifle.vercel.app/work/stock-management">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Stock management system, by Yabets Kifle">
+<meta property="og:description" content="Inventory for a shop or warehouse, where staff and admins see different things.">
+<meta property="og:url" content="https://yabetskifle.vercel.app/work/stock-management">
+<meta property="og:image" content="https://yabetskifle.vercel.app/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/archivo-BiZWqQLQ.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" crossorigin href="/assets/style-Ccl6VE9-.css">
+  <link rel="stylesheet" crossorigin href="/assets/work-BBHwabOk.css">
+</head>
+<body class="work" style="--floor:#22313b;--on:#fff">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top">
+  <a class="plate" href="/">Yabets Kifle</a>
+  <nav class="plate" aria-label="Main"><a href="/#harifmoments">Work</a><a href="/#about">About</a><a href="/#contact">Contact</a></nav>
+</header>
+<main id="main" tabindex="-1">
+  <div class="sign"><div>
+    <h1>Stock management system</h1>
+    <p class="lead">Inventory for a shop or warehouse, where staff and admins see different things.</p>
+    
+  </div></div>
+  <dl class="facts"><div><dt>My part</dt><dd>Full-stack developer</dd></div><div><dt>When</dt><dd>2025 to 2026, personal project</dd></div><div><dt>Built with</dt><dd>Next.js, TypeScript, Prisma, PostgreSQL on Supabase</dd></div></dl>
+  
+  <section><h2>Why it exists</h2><div><p class="lead">I built it to work through a real inventory system from the database up: knowing what’s left before it runs out.</p></div></section>
+  <section><h2>What I built</h2><ul><li>Products and categories, with stock in and stock out</li><li>Alerts when an item runs low</li><li>Roles, so an admin can add and manage other admins</li><li>A log of every stock movement</li><li>A dashboard with charts</li></ul></section>
+  
+  <section><h2>Worth knowing</h2><div><h3>A real schema</h3><p>I modelled products, movements and users in a normalised PostgreSQL schema with Prisma.</p><h3>Checking on the server</h3><p>The API validates requests and checks the user’s role.</p></div></section>
+  <nav class="next" aria-label="More projects"><a href="/work/harifmoments"><span>Next project</span><b>HarifMoments</b></a><a class="textlink" href="/#harifmoments">Back to the building</a></nav>
+</main>
+<script>
+// Counts the visit for the admin analytics page, like src/lib/analytics-client.ts
+(() => {
+  let id = 'unknown', isNew = false
+  try {
+    id = sessionStorage.yt_sid ||= crypto.randomUUID()
+    if (!sessionStorage.yt_seen) { sessionStorage.yt_seen = '1'; isNew = true }
+  } catch {}
+  const body = JSON.stringify({ type: 'pageview', path: location.pathname, referrer: document.referrer || undefined, sessionId: id, isNew })
+  navigator.sendBeacon?.('/api/track', new Blob([body], { type: 'application/json' }))
+})()
+</script>
+</body>
+</html>

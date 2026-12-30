@@ -24,7 +24,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://yabetskifle.vercel.app"),
   title: {
     default: "Yabets Kifle — Frontend Developer · Full-stack with Next.js",
     template: "%s — Yabets Kifle"
@@ -71,7 +71,7 @@ export default async function RootLayout({
 
   // JSON-LD Person schema — helps Google show name, role, photo, links
   // as a rich result when someone searches for the person by name.
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://yabetskifle.vercel.app"
   const personSchema = profile && {
     "@context": "https://schema.org",
     "@type": "Person",

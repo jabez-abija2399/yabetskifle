@@ -12,7 +12,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
 
   if (!project) return { title: "Project Not Found" }
 
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://yabetskifle.vercel.app"
   return {
     title: project.title,
     description: project.purpose || project.description.slice(0, 160),

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>EstateLedger, by Yabets Kifle</title>
+<meta name="description" content="Find a property on the map, then check who really owns it before you pay.">
+<meta name="theme-color" content="#22313b">
+<link rel="canonical" href="https://yabetskifle.vercel.app/work/estateledger">
+<meta property="og:type" content="article">
+<meta property="og:title" content="EstateLedger, by Yabets Kifle">
+<meta property="og:description" content="Find a property on the map, then check who really owns it before you pay.">
+<meta property="og:url" content="https://yabetskifle.vercel.app/work/estateledger">
+<meta property="og:image" content="https://yabetskifle.vercel.app/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/archivo-BiZWqQLQ.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" crossorigin href="/assets/style-Ccl6VE9-.css">
+  <link rel="stylesheet" crossorigin href="/assets/work-BBHwabOk.css">
+</head>
+<body class="work" style="--floor:#22313b;--on:#fff">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top">
+  <a class="plate" href="/">Yabets Kifle</a>
+  <nav class="plate" aria-label="Main"><a href="/#harifmoments">Work</a><a href="/#about">About</a><a href="/#contact">Contact</a></nav>
+</header>
+<main id="main" tabindex="-1">
+  <div class="sign"><div>
+    <h1>EstateLedger</h1>
+    <p class="lead">Find a property on the map, then check who really owns it before you pay.</p>
+    <p class="actions"><a class="button" href="https://swafri-blockchain-real-estate.vercel.app/">Open EstateLedger</a></p>
+  </div></div>
+  <dl class="facts"><div><dt>My part</dt><dd>Frontend developer</dd></div><div><dt>When</dt><dd>2026, hackathon</dd></div><div><dt>Built with</dt><dd>Map search, wallet signatures, ERC-721 records on a test network</dd></div></dl>
+  <figure><img src="/assets/estate-home-BwwpyOrU.webp" width="1280" height="800" alt="EstateLedger home page with an example title review record"><figcaption>The home page, with an example title record</figcaption></figure>
+  <section><h2>Why it exists</h2><div><p class="lead">Property deals are slow and hard to trust. Buyers can’t easily verify an owner, and the same paperwork repeats at every step. EstateLedger turns each risky step into a check you can see.</p></div></section>
+  <section><h2>What I built</h2><ul><li>Map search by area, price, amenities and verified title</li><li>Identity checks linked to a wallet signature</li><li>Title records on a blockchain, after an admin reviews the papers</li><li>Lease and escrow steps, tracked from application to release</li><li>Review queues, risk scores and an audit log for admins</li></ul></section>
+  <figure><img src="/assets/estate-flow-D6IbxNAf.webp" width="1280" height="597" alt="EstateLedger page explaining discovery, title records, leases and oversight" loading="lazy"><figcaption>The four parts of the product</figcaption></figure>
+  <section><h2>Worth knowing</h2><div><h3>Three kinds of user</h3><p>Tenants, owners and admins each see a different product. The challenge was keeping that from sprawling into three dashboards.</p><h3>Honest waiting states</h3><p>Money in escrow or a transaction not yet confirmed needs its own message, not a spinner.</p><h3>What it isn’t</h3><p>It’s a proof of concept on a test network. It doesn’t transfer legal title.</p></div></section>
+  <nav class="next" aria-label="More projects"><a href="/work/stock-management"><span>Next project</span><b>Stock management system</b></a><a class="textlink" href="/#harifmoments">Back to the building</a></nav>
+</main>
+<script>
+// Counts the visit for the admin analytics page, like src/lib/analytics-client.ts
+(() => {
+  let id = 'unknown', isNew = false
+  try {
+    id = sessionStorage.yt_sid ||= crypto.randomUUID()
+    if (!sessionStorage.yt_seen) { sessionStorage.yt_seen = '1'; isNew = true }
+  } catch {}
+  const body = JSON.stringify({ type: 'pageview', path: location.pathname, referrer: document.referrer || undefined, sessionId: id, isNew })
+  navigator.sendBeacon?.('/api/track', new Blob([body], { type: 'application/json' }))
+})()
+</script>
+</body>
+</html>

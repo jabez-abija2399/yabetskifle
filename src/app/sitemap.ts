@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next"
 import { PortfolioService } from "@/services/portfolio"
 
-const SITE = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"
+const SITE = process.env.NEXT_PUBLIC_SITE_URL || "https://yabetskifle.vercel.app"
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const [projects, posts] = await Promise.all([
@@ -13,6 +13,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   const staticRoutes: MetadataRoute.Sitemap = [
     { url: `${SITE}/`,         lastModified: now, changeFrequency: "weekly", priority: 1.0 },
+    ...["harifmoments", "gojoline", "afridea", "munich-tech-expo", "estateledger", "stock-management"].map((slug) => ({
+      url: `${SITE}/work/${slug}`, lastModified: now, changeFrequency: "monthly" as const, priority: 0.9,
+    })),
     { url: `${SITE}/projects`, lastModified: now, changeFrequency: "weekly", priority: 0.9 },
     { url: `${SITE}/blog`,     lastModified: now, changeFrequency: "weekly", priority: 0.8 },
   ]

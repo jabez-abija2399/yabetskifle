@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Munich Tech Expo, by Yabets Kifle</title>
+<meta name="description" content="The website of a deep tech summit in Germany, built from Addis Ababa.">
+<meta name="theme-color" content="#12407f">
+<link rel="canonical" href="https://yabetskifle.vercel.app/work/munich-tech-expo">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Munich Tech Expo, by Yabets Kifle">
+<meta property="og:description" content="The website of a deep tech summit in Germany, built from Addis Ababa.">
+<meta property="og:url" content="https://yabetskifle.vercel.app/work/munich-tech-expo">
+<meta property="og:image" content="https://yabetskifle.vercel.app/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/archivo-BiZWqQLQ.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" crossorigin href="/assets/style-Ccl6VE9-.css">
+  <link rel="stylesheet" crossorigin href="/assets/work-BBHwabOk.css">
+</head>
+<body class="work" style="--floor:#12407f;--on:#fff">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top">
+  <a class="plate" href="/">Yabets Kifle</a>
+  <nav class="plate" aria-label="Main"><a href="/#harifmoments">Work</a><a href="/#about">About</a><a href="/#contact">Contact</a></nav>
+</header>
+<main id="main" tabindex="-1">
+  <div class="sign"><div>
+    <h1>Munich Tech Expo</h1>
+    <p class="lead">The website of a deep tech summit in Germany, built from Addis Ababa.</p>
+    <p class="actions"><a class="button" href="https://munichtechexpo.com">Open munichtechexpo.com</a></p>
+  </div></div>
+  <dl class="facts"><div><dt>My part</dt><dd>Frontend developer intern at HOPn, remote</dd></div><div><dt>When</dt><dd>August 2025 to February 2026</dd></div><div><dt>Built with</dt><dd>React, TypeScript, Tailwind CSS, REST APIs</dd></div></dl>
+  <figure><img src="/assets/munich-2026-BqOavhvx.webp" width="1280" height="620" alt="The Munich Tech Expo 2026 site, with buttons to apply as an exhibitor and buy visitor tickets"><figcaption>The site for the 2026 event. Their team has changed it a lot since</figcaption></figure>
+  <section><h2>Why it exists</h2><div><p class="lead">The expo needed one site for visitors, exhibitors, startups and investors.</p></div></section>
+  <section><h2>What I built</h2><ul><li>The first production version of the site</li><li>More than 15 reusable React and TypeScript components</li><li>Pages connected to the team’s REST APIs</li><li>Layouts for phone and desktop</li></ul></section>
+  
+  <section><h2>Worth knowing</h2><div><h3>Faster pages</h3><p>Pages loaded 15% faster by the end of my internship than when I started.</p><h3>Working at a distance</h3><p>I worked remotely from Addis Ababa, in an agile team spread across countries.</p></div></section>
+  <nav class="next" aria-label="More projects"><a href="/work/estateledger"><span>Next project</span><b>EstateLedger</b></a><a class="textlink" href="/#harifmoments">Back to the building</a></nav>
+</main>
+<script>
+// Counts the visit for the admin analytics page, like src/lib/analytics-client.ts
+(() => {
+  let id = 'unknown', isNew = false
+  try {
+    id = sessionStorage.yt_sid ||= crypto.randomUUID()
+    if (!sessionStorage.yt_seen) { sessionStorage.yt_seen = '1'; isNew = true }
+  } catch {}
+  const body = JSON.stringify({ type: 'pageview', path: location.pathname, referrer: document.referrer || undefined, sessionId: id, isNew })
+  navigator.sendBeacon?.('/api/track', new Blob([body], { type: 'application/json' }))
+})()
+</script>
+</body>
+</html>
