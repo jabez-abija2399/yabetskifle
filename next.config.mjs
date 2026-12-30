@@ -1,4 +1,9 @@
 const nextConfig = {
+  // The homepage is the static 3D site in public/home.html, built from the
+  // Yabets-Kifle repo. Remove this rule to bring back src/app/page.tsx.
+  async rewrites() {
+    return { beforeFiles: [{ source: "/", destination: "/home.html" }] };
+  },
   images: {
     formats: ["image/avif", "image/webp"],
     minimumCacheTTL: 86400,
