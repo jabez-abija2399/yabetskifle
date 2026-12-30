@@ -31,10 +31,10 @@
     
   </div></div>
   <dl class="facts"><div><dt>My part</dt><dd>Full-stack developer</dd></div><div><dt>When</dt><dd>2025 to 2026, personal project</dd></div><div><dt>Built with</dt><dd>Next.js, TypeScript, Prisma, PostgreSQL on Supabase</dd></div></dl>
-  
+  <figure><img src="/assets/stock-levels-DrIaY_rE.webp" width="1280" height="800" alt="Stock levels table: LED bulbs and jebenas are marked low, everything else in stock"><figcaption>What’s left in each warehouse. Low items come first. Sample data</figcaption></figure>
   <section><h2>Why it exists</h2><div><p class="lead">I built it to work through a real inventory system from the database up: knowing what’s left before it runs out.</p></div></section>
-  <section><h2>What I built</h2><ul><li>Products and categories, with stock in and stock out</li><li>Alerts when an item runs low</li><li>Roles, so an admin can add and manage other admins</li><li>A log of every stock movement</li><li>A dashboard with charts</li></ul></section>
-  
+  <section><h2>What I built</h2><ul><li>Products, stock in and stock out, across several warehouses</li><li>Alerts when an item falls below its minimum</li><li>Four roles, from viewer to super admin</li><li>A log of every stock movement</li><li>Barcode scanning, and import from a spreadsheet</li><li>Reports on sales, spending and stock value</li></ul></section>
+  <figure><img src="/assets/stock-reports-CxCdFB-P.webp" width="1280" height="800" alt="Reports page with revenue, spending and top categories" loading="lazy"><figcaption>Reports, again with sample data</figcaption></figure>
   <section><h2>Worth knowing</h2><div><h3>A real schema</h3><p>I modelled products, movements and users in a normalised PostgreSQL schema with Prisma.</p><h3>Checking on the server</h3><p>The API validates requests and checks the user’s role.</p></div></section>
   <nav class="next" aria-label="More projects"><a href="/work/harifmoments"><span>Next project</span><b>HarifMoments</b></a><a class="textlink" href="/#harifmoments">Back to the building</a></nav>
 </main>
