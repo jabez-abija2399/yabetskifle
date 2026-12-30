@@ -18,8 +18,8 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Yabets Kifle","url":"https://yabetskifle.vercel.app/","image":"https://yabetskifle.vercel.app/og.jpg","jobTitle":"Frontend and full-stack developer","worksFor":{"@type":"Organization","name":"Axova","url":"https://www.axova.io/"},"address":{"@type":"PostalAddress","addressLocality":"Addis Ababa","addressCountry":"ET"},"knowsLanguage":["am","en"],"knowsAbout":["React","Next.js","TypeScript","Node.js","PostgreSQL"],"sameAs":["https://www.linkedin.com/in/yabets-kifle/","https://github.com/jabez-abija2399"]}
 </script>
-  <script type="module" crossorigin src="/assets/index-BfrxSPaI.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/style-Ccl6VE9-.css">
+  <script type="module" crossorigin src="/assets/index-oCOrKqS3.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/style-BAgAadU0.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
@@ -49,7 +49,7 @@
     <img class="poster" src="/assets/poster-D5KKArwB.webp" width="1078" height="1100" alt="" fetchpriority="high">
     <div class="panel">
       <h1>Yabets Kifle</h1>
-      <p class="lead">I’m a frontend and full-stack developer in Addis Ababa, working at Axova. This building holds four products I helped build, and all of them are live. Take the stairs down.</p>
+      <p class="lead">I’m a frontend and full-stack developer in Addis Ababa, working at Axova. This building holds four products I helped build, and all of them are live. Three of the floors work, so touch things.</p>
       <p class="actions"><a class="button" href="#harifmoments">Start on floor 3</a> <a class="textlink" href="/Yabets-Kifle-CV.pdf">Read my CV</a> <a class="textlink" href="#contact">Write to me</a></p>
     </div>
   </section>
@@ -59,6 +59,11 @@
       <img class="flat" src="/assets/harif-DKWQ408O.webp" width="1024" height="576" loading="lazy" alt="HarifMoments home page, with a keepsake box full of wedding photos">
       <h2>HarifMoments</h2>
       <p class="lead">Wedding guests scan a code, then their wishes and photos appear on the big screen. No app, no login.</p>
+      <form class="toy" id="wish" novalidate>
+        <label for="wish-t">Leave the couple a wish</label>
+        <div class="ask"><input id="wish-t" name="text" maxlength="60" autocomplete="off" enterkeyhint="done"><button>Put it on the wall</button></div>
+        <p role="status"></p>
+      </form>
       <p>I’m co-founder and lead the frontend. I built the live signboard, which updates as guests write, and exports that print at A3 and A2 without going soft.</p>
       <p class="tools">Next.js, TypeScript, Supabase Realtime, Fabric.js</p>
       <p class="actions"><a class="button" href="/work/harifmoments">See how I built it</a> <a class="textlink" href="https://harifmoments.com">Open harifmoments.com</a></p>
@@ -70,8 +75,16 @@
       <img class="flat" src="/assets/gojoline-Bhtas2NU.webp" width="1024" height="640" loading="lazy" alt="Gojoline home page, with a box to describe your business and a phone showing the finished café site">
       <h2>Gojoline</h2>
       <p class="lead">A café owner describes the business in a chat, in Amharic or English, and gets a working website.</p>
+      <form class="toy" id="site" novalidate>
+        <label for="site-t">Name a business</label>
+        <div class="ask"><input id="site-t" name="text" maxlength="28" autocomplete="off" enterkeyhint="done"><button>Build its site</button></div>
+        <fieldset><legend class="off">Kind of business</legend>
+          <label><input type="radio" name="kind" value="cafe" checked>Café</label><label><input type="radio" name="kind" value="salon">Salon</label><label><input type="radio" name="kind" value="shop">Shop</label>
+        </fieldset>
+        <p role="status"></p>
+      </form>
       <p>I built it alone. Each site comes with booking or order forms, sends alerts to Telegram, and paid plans go through Telebirr.</p>
-      <p class="tools">Named after the gojo, the round thatched house in this room</p>
+      <p class="tools">Named after the gojo, a round thatched house</p>
       <p class="actions"><a class="button" href="/work/gojoline">See how I built it</a> <a class="textlink" href="https://gojoline.afridea.et/en">Open gojoline.afridea.et</a></p>
     </div>
   </section>
@@ -81,6 +94,11 @@
       <img class="flat" src="/assets/afridea-D-rJU0vv.webp" width="1024" height="640" loading="lazy" alt="Afridea home page, with a poll about the date of Genna">
       <h2>Afridea</h2>
       <p class="lead">Where Ethiopia asks each other things: rent, passports, exams, which kitfo is best.</p>
+      <div class="toy" id="poll" role="group" aria-labelledby="poll-h">
+        <p class="q" id="poll-h">So, which kitfo is best?</p>
+        <div class="votes"><button type="button" aria-pressed="false">Raw</button><button type="button" aria-pressed="false">Leb leb</button><button type="button" aria-pressed="false">Cooked</button></div>
+        <p role="status"></p>
+      </div>
       <p>I founded it and built all of it: questions, discussions, polls, events and place reviews, in Amharic and English.</p>
       <p class="tools">Next.js, TypeScript, PostgreSQL on Neon, Drizzle</p>
       <p class="actions"><a class="button" href="/work/afridea">See how I built it</a> <a class="textlink" href="https://afridea.et">Open afridea.et</a></p>
@@ -101,8 +119,11 @@
   <div class="street" id="street">
     <section class="also" aria-labelledby="also-h">
       <h2 id="also-h">Smaller builds on the same street</h2>
+      <div class="feature">
+        <img src="/assets/estate-home-BwwpyOrU.webp" width="1280" height="800" loading="lazy" alt="EstateLedger home page, with a title record stamped as reviewed">
+        <div><h3><a href="/work/estateledger">EstateLedger</a></h3><p>Hackathon project. Find a property on the map, then check who really owns it before you pay.</p><p class="tools">Map search, wallet proof, escrow steps</p></div>
+      </div>
       <ul class="rows">
-        <li><h3><a href="/work/estateledger">EstateLedger</a></h3><p>Hackathon project. Find a property on the map, then check who really owns it before you pay.</p><p class="tools">Map search, wallet proof, escrow steps</p></li>
         <li><h3><a href="/work/stock-management">Stock management system</a></h3><p>Inventory for a shop or warehouse, where staff and admins see different things.</p><p class="tools">Next.js, Prisma, PostgreSQL</p></li>
         <li><h3>Training centre dashboard</h3><p>Freelance work. Students, courses and payments in one admin panel for more than 100 users.</p><p class="tools">React, TypeScript, Tailwind CSS</p></li>
       </ul>
@@ -112,10 +133,12 @@
       <div>
         <h2 id="gates-h">AI writes with me. It doesn’t sign off.</h2>
         <p>I work with Claude Code and Cursor every day, so I built a control kit around them. The acceptance criteria are written first. Then nothing merges until it passes every gate, in this order.</p>
+        <p id="gates-how" hidden>Press a gate to make it fail.</p>
       </div>
-      <ol>
-        <li>Acceptance criteria</li><li>Type check</li><li>Lint</li><li>Tests</li><li>Build</li><li>End-to-end run</li>
-      </ol>
+      <div>
+        <ol id="gates"><li>Acceptance criteria</li><li>Type check</li><li>Lint</li><li>Tests</li><li>Build</li><li>End-to-end run</li></ol>
+        <p class="merge" id="merge" role="status">Merged</p>
+      </div>
     </section>
 
     <section class="also" aria-labelledby="wrote-h">
@@ -162,7 +185,7 @@
       <p class="actions"><a class="button" href="mailto:yabetskifle9@gmail.com">Write an email</a> <button class="ghost" type="button" id="copy" hidden>Copy address</button></p>
       <p role="status" id="copied"></p>
       <ul class="links"><li><a href="https://www.linkedin.com/in/yabets-kifle/">LinkedIn</a></li><li><a href="https://github.com/jabez-abija2399">GitHub</a></li><li><a href="/Yabets-Kifle-CV.pdf">CV (PDF)</a></li></ul>
-      <p class="tools">Addis Ababa, UTC+3. I reply in Amharic or English.</p>
+      <p class="tools"><span id="clock">Addis Ababa, UTC+3.</span> I reply in Amharic or English.</p>
     </div>
   </section>
 </main>
